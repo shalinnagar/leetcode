@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0704-binary-search](https://github.com/shalinnagar/leetcode/tree/master/0704-binary-search) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/shalinnagar/leetcode/tree/master/0974-subarray-sums-divisible-by-k) |
 ## Hash Table
 |  |
@@ -23,4 +24,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2177-find-three-consecutive-integers-that-sum-to-a-given-number](https://github.com/shalinnagar/leetcode/tree/master/2177-find-three-consecutive-integers-that-sum-to-a-given-number) |
+## Binary Search
+|  |
+| ------- |
+| [0704-binary-search](https://github.com/shalinnagar/leetcode/tree/master/0704-binary-search) |
 <!---LeetCode Topics End-->
